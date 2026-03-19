@@ -46,7 +46,7 @@ public class Main {
         System.out.println("TEMPLATE (não pode mudar):");
         template.printResumo();
 
-        System.out.println("PROVA A (alterada):");
+        System.out.println("PROVA A (alterada): ");
         provaA.printResumo();
     }
 }
